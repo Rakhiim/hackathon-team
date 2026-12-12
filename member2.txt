@@ -1,0 +1,1 @@
+Idea: Posture tracking web app that sends gentle real-time reminders during long desk sessions.
